@@ -1,0 +1,21 @@
+{
+  "name": "NYC Health Code Violation Analyzer",
+  "short_name": "Health Analyzer",
+  "description": "Upload a photo of a kitchen or food preparation area to analyze it for potential New York City health code violations.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

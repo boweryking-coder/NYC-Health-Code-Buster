@@ -1,0 +1,5 @@
+{
+  "name": "NYC Health Code Violation Analyzer",
+  "description": "Upload a photo of a kitchen or food preparation area to analyze it for potential New York City health code violations. The app uses AI to identify issues and suggest remedies.",
+  "requestFramePermissions": []
+}
